@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<style>
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;   /* 上下排列 */
+    justify-content: flex-start;
+    align-items: center;
+    min-height: 100vh;
+    overflow-y: auto;
+    background-color: #eef2f3;
+    font-family: Arial, sans-serif;
+    padding: 20px 0;
+}
+
+form {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    width: 90%;        /* 占屏幕 90% */
+    max-width: 400px;  /* 最大 400px */
+    text-align: center;
+}
+
+input[type="text"] {
+    width: 90%;
+    padding: 15px;
+    font-size: 18px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input[type="submit"] {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+.mybot {
+    background-color: blue;
+    color: white;
+    padding: 20px 70px;
+    border-radius: 100px;
+    border: none;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    margin-bottom: 40px;
+}
+
+.mybot:hover {
+    transform: scale(1.1);
+    background-color: black;
+}
+
+.main-image {
+    width: 90%;       /* 占屏幕 90% */
+    max-width: 400px;
+    transition: transform 1s ease;
+    margin-top: 20px;
+}
+
+.main-image:hover {
+    transform: rotate(10deg) scale(1.05);
+}
+
+a {
+    color: blue;
+    font-size: 18px;
+    margin-top: 20px;
+}
+</style>
+</head>
+<body>
+
+<form action="kaster.html" method="get">
+    <h2>Your name:</h2>
+    <input type="text" name="name" placeholder="Name" required><br>
+    <input type="submit" class="mybot" value="Confirm">
+</form>
+
+<img src="https://hips.hearstapps.com/hmg-prod/images/stsci-01ga6knv1s3tp2jbpcdt8g826t-1662348727.png?crop=1.00xw:0.867xh;0,0" class="main-image" alt="示例图片">
+
+<a href="#" onclick="checkPassword(event)">最喜欢的人</a>
+
+<script>
+function checkPassword(event) {
+    event.preventDefault();
+    let password = prompt("请输入密码：");
+    if (password === "080310") {
+        window.open("最喜欢的人.html", "_blank");
+    } else {
+        alert("密码错误！");
+    }
+}
+</script>
+
+</body>
+</html>
